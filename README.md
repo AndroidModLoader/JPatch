@@ -31,7 +31,7 @@
  - Fix wheelie not working with buttons
  - Fixes a little rotations that are skipped for entities
  - Fix friction between peds
- - Fix running melee attacks not hitting
+ - Fix running melee attacks not hitting peds
  - Fix cars and bikes losing grip after an unrelated skid, `FixWheelGripAfterSkid`
  - Fix rockets accelerating too quickly at high FPS, `FixRocketAccelerationHighFPS`
  - Fix boat steering, braking and reverse response at high FPS, `FixBoatInputsHighFPS`
@@ -46,6 +46,7 @@
  - Fix overheated engines losing health too quickly at high FPS, `FixEngineFireDamageHighFPS`
  - SilentPatch: Keep wrecked vehicles from exploding again after the driver leaves, `SP_FixVehicleDoubleExplosion`
  - SilentPatch: Reset emergency dispatch timers, post-rain effects, free resprays and mission ped ranges on game restart, `SP_FixGameRestartState`
+ - Texture caches and IMG archives have true 4 GB support, `Fix4GFiles`
  
 **Since v1.10.1**
  - An ability to use 4 fingers!
@@ -110,7 +111,7 @@
  - Horizon background darkness fix
  - Fixes a little rotations that are skipped for entities
  - Fix friction between peds
- - Fix running melee attacks not hitting
+ - Fix running melee attacks not hitting peds
  - Fix cars and bikes losing grip after an unrelated skid, `FixWheelGripAfterSkid`
  - Fix rockets accelerating too quickly at high FPS, `FixRocketAccelerationHighFPS`
  - Fix boat steering, braking and reverse response at high FPS, `FixBoatInputsHighFPS`
@@ -125,6 +126,7 @@
  - Fix overheated engines losing health too quickly at high FPS, `FixEngineFireDamageHighFPS`
  - SilentPatch: Keep wrecked vehicles from exploding again after the driver leaves, `SP_FixVehicleDoubleExplosion`
  - SilentPatch: Reset emergency dispatch timers, post-rain effects, free resprays and mission ped ranges on game restart, `SP_FixGameRestartState`
+ - Texture caches and IMG archives have true 4 GB support, `Fix4GFiles`
  
 **Since v1.10.1**
  - An ability to use 4 fingers!
@@ -228,6 +230,8 @@
  - Manual landing gears for planes
  - Shadow does not disappear in water
  - Shadow does not disappear when entering a vehicle
+ - Fixed a silence after new track starts, endless silence when no next track was queued
+ - Texture caches and IMG archives have true 4 GB support, `Fix4GFiles`
  - Ported multiple fixes from v2.00:
    - Rotor blur *by Peepo*
    - VitaPort: Fixed cheats hashtable
@@ -518,6 +522,8 @@
  - Manual landing gears for planes
  - Shadow does not disappear in water
  - Shadow does not disappear when entering a vehicle
+ - Fixed a silence after new track starts, endless silence when no next track was queued
+ - Texture caches and IMG archives have true 4 GB support, `Fix4GFiles`
 
 **Since v1.10.1**
  - Since SocialClub was buried, it was also removed from the game
