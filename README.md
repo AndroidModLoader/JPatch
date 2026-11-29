@@ -216,7 +216,7 @@
  - Sprayable weapons now follow the camera pitch
  - Lock-on feature is now possible with fists/melee weapons
  - Game should now have a full mouse+keyboard support, `MouseFix`
- - Mixtape: user tracks on radio station 12 (Android/media/`com.rockstargames.gtasa`/Mixtape)
+ - Mixtape: user tracks on radio station 12 (Android/media/`com.rockstargames.gtasa`/Mixtape or Media/Mixtape or Music/Mixtape)
  - Reverb in interiors and underwater is back (PC audio zones), `AudioReverb`
  - Radio bass EQ is back (car stereo upgrade, per-vehicle radio EQ), `RadioBassEQ`
  - Engine at high FPS: engine force after gear shifts, rev sound and top gear engine note no longer run faster, `FixEngineHighFPS`
@@ -508,7 +508,7 @@
  - Sprayable weapons now follow the camera pitch
  - Lock-on feature is now possible with fists/melee weapons
  - Game should now have a full mouse+keyboard support, `MouseFix`
- - Mixtape: user tracks on radio station 12 (Android/media/`com.rockstargames.gtasa`/Mixtape)
+ - Mixtape: user tracks on radio station 12 (Android/media/`com.rockstargames.gtasa`/Mixtape or Media/Mixtape or Music/Mixtape)
  - Reverb in interiors and underwater is back (PC audio zones), `AudioReverb`
  - Radio bass EQ is back (car stereo upgrade, per-vehicle radio EQ), `RadioBassEQ`
  - Engine at high FPS: engine force after gear shifts, rev sound and top gear engine note no longer run faster, `FixEngineHighFPS`
