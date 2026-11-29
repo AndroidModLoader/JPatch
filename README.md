@@ -558,7 +558,6 @@
 **Planned/TODO (not ready or broken now)**
  - FoodEatingFix by JuniorDjjr
  - Doubled the directional light sources on models (to match the PC version) <- Shaders thingo :(
- - Bring back normal BMX controls
 </details>
 
 <details>
