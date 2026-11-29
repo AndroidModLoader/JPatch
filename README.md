@@ -6,7 +6,9 @@
  Currently i can fix those things:
 
 ### ***GTA:VC v1.12***
-**Since v1.11.0**
+<details>
+<summary><strong>Since v1.11.0</strong></summary>
+
  - Bringing back missing render states with the fog
  - Bring back crouching
  - Fixed simulation speed
@@ -47,22 +49,37 @@
  - SilentPatch: Keep wrecked vehicles from exploding again after the driver leaves, `SP_FixVehicleDoubleExplosion`
  - SilentPatch: Reset emergency dispatch timers, post-rain effects, free resprays and mission ped ranges on game restart, `SP_FixGameRestartState`
  - Texture caches and IMG archives have true 4 GB support, `Fix4GFiles`
+</details>
  
-**Since v1.10.1**
+<details>
+<summary><strong>Since v1.10.1</strong></summary>
+
  - An ability to use 4 fingers!
  - Increased rendering buffer size
+</details>
 
-**Since v1.9.1**
+<details>
+<summary><strong>Since v1.9.1</strong></summary>
+
  - mrx.enginner: Fix Xclipse using DXT (without even supporting it)
+</details>
  
-**Since v1.9**
+<details>
+<summary><strong>Since v1.9</strong></summary>
+
  - A small optimisation for hashing functions (slightly speed ups loading)
  - **A fix for 1.12 crash**
+</details>
 
-**Since v1.8.1**
+<details>
+<summary><strong>Since v1.8.1</strong></summary>
+
  - Fixing drunk camera on high FPS
+</details>
  
-**Since v1.8**
+<details>
+<summary><strong>Since v1.8</strong></summary>
+
  - GLAlphaFunc mod is now included (fixing a crash on Huawei phones)
  - Fixed boat speed on high FPS
  - Fix wheels rotation speed on high FPS
@@ -85,12 +102,15 @@
  - Now it's possible to remove ZERO's from money text
  - 44100Hz audio support without a mod "OpenAL Update"
  - Sound reflections and reverb near walls are back (PC "Dynamic Acoustic Modeling"), `AudioReverb`
+</details>
  
 ### ***GTA:VC v1.09***
 **Planned/TODO (not ready or broken now)**
  - Not sure, maybe timer-related bugs in save files
 
-**Since v1.11.0**
+<details>
+<summary><strong>Since v1.11.0</strong></summary>
+
  - Bringing back missing render states with the fog
  - Bring back crouching
  - Fixed simulation speed
@@ -127,30 +147,51 @@
  - SilentPatch: Keep wrecked vehicles from exploding again after the driver leaves, `SP_FixVehicleDoubleExplosion`
  - SilentPatch: Reset emergency dispatch timers, post-rain effects, free resprays and mission ped ranges on game restart, `SP_FixGameRestartState`
  - Texture caches and IMG archives have true 4 GB support, `Fix4GFiles`
+</details>
  
-**Since v1.10.1**
+<details>
+<summary><strong>Since v1.10.1</strong></summary>
+
  - An ability to use 4 fingers!
  - Increased rendering buffer size
+</details>
 
-**Since v1.9.1**
+<details>
+<summary><strong>Since v1.9.1</strong></summary>
+
  - mrx.enginner: Fix Xclipse using DXT (without even supporting it)
+</details>
 
-**Since v1.9**
+<details>
+<summary><strong>Since v1.9</strong></summary>
+
  - A small optimisation for hashing functions (slightly speed ups loading)
+</details>
 
- **Since v1.8.1**
+<details>
+ <summary><strong>Since v1.8.1</strong></summary>
+
  - Fixing drunk camera on high FPS
+</details>
 
-**Since v1.8**
+<details>
+<summary><strong>Since v1.8</strong></summary>
+
  - GLAlphaFunc mod is now included (fixing a crash on Huawei phones)
  - Now it's possible to remove ZERO's from money text
  - 44100Hz audio support without a mod "OpenAL Update"
  - Sound reflections and reverb near walls are back (PC "Dynamic Acoustic Modeling"), `AudioReverb`
+</details>
 
-**Since v1.7**
+<details>
+<summary><strong>Since v1.7</strong></summary>
+
  - FX particles draw distance scaler (default is x2.5)
+</details>
 
-**Since v1.5.1**
+<details>
+<summary><strong>Since v1.5.1</strong></summary>
+
  - Bringing back a framelimiter (may be inaccurate)
  - Water texture scrolling speed fix on high FPS
  - Fixed incorrect physics target (fixes small physical glitches with the vehicles, but also probably creates some)
@@ -162,8 +203,11 @@
  - Static light shadows (from traffic lights, poles and more) draw distance is 3 times bigger
  - Bumped a limit of static shadows!
  - Fixing a crash of "Unprotected" APK (FLA bug)
+</details>
 
-**Since v1.5**
+<details>
+<summary><strong>Since v1.5</strong></summary>
+
  - Vertex Weights
  - Fixed boat speed on high FPS
  - Fix wheels rotation speed on high FPS
@@ -174,9 +218,12 @@
  - RE3: Fix R* optimization that prevents peds to spawn
  - RE3: Road reflections
  - Fix traffic lights
+</details>
 
 ### ***GTA:SA v2.10 (64-bit)***
-**Since v1.11.0**
+<details>
+<summary><strong>Since v1.11.0</strong></summary>
+
  - rx: Rhino now has fully functional lights
  - SilentPatch: two-players mode fixes
  - SilentPatch: restore weather ped replies
@@ -257,8 +304,11 @@
    - BengbuGuards: Player's plane won't disappear after it explodes
    - MTA: Fix slippery floor
    - Static shadows are moved to the ground a bit
+</details>
 
-**Since v1.10.1**
+<details>
+<summary><strong>Since v1.10.1</strong></summary>
+
  - Since SocialClub was buried, it was also removed from the game
  - PC-like camera that does not move behind you all the time!
  - Fixed an issue where bushes would suddenly switch to dark mode
@@ -268,8 +318,11 @@
  - Improved Inversed Kinematics for character's feet
  - Increased rendering buffer size
  - Entities are now fading out before disappearing like on PC!
+</details>
 
-**Since v1.10.0**
+<details>
+<summary><strong>Since v1.10.0</strong></summary>
+
  - "Select Steering mode" doesnt appear every new game!
  - A bit smoother Boat control
  - An ability to use 4 fingers!
@@ -277,8 +330,11 @@
  - Some settings now support SAUtils
  - SilentPatch: Revert leftover GTA III code making Securicars very fragile against the player
  - SilentPatch: Drugged up GSF members will now correctly play a dialogue line refusing to join CJ's gang when the player tries to recruit them
+</details>
 
-**Since v1.9.1**
+<details>
+<summary><strong>Since v1.9.1</strong></summary>
+
  - Fixing colored vehicle lights when we have vehiclelights texture in multiple TexDBs
  - Fixes vehicle's turning speed at high FPS
  - Along with ForceDXT, ForceETC and ForcePVR been added
@@ -287,8 +343,11 @@
  - Stop criminals screaming when they run away from cops
  - **AFK/Idle camera!**
  - Fixed broken characters sizes in menu with FPS enabled
+</details>
 
-**Since v1.9**
+<details>
+<summary><strong>Since v1.9</strong></summary>
+
  - A small optimisation for textures loading speed (hashing function)
  - Fixed crazy vehicle shaking (swinging chassis) on high FPS
  - SilentPatch: Fixed an AI issue where enemies became too accurate after the player had been in the car earlier
@@ -317,8 +376,11 @@
  - SilentPatch: Streaming memory bug fix
  - Peds are catching fire when they're in a source
  - Fixed fading in entities at max reflection settings (fixes Rhino wheels and not only)
+</details>
 
-**Since v1.8.1**
+<details>
+<summary><strong>Since v1.8.1</strong></summary>
+
  - SilentPatch: Impound garages
  - SilentPatch: Bigger mirror quality on medium-high settings
  - Fixed a glitch with the timer on high FPS
@@ -331,8 +393,11 @@
  - Water color fix (from SkyGFX)
  - Dont burn player that are driving burning BMX
  - Enabled CJ's clothes response to the wind in some vehicles
+</details>
 
-**Since v1.8**
+<details>
+<summary><strong>Since v1.8</strong></summary>
+
  - Able to skip "drive" (tripskip)
  - Fixed "collideable" particles such as gunshells (reversed from FxsFuncs)
  - GLAlphaFunc mod is now included (fixing a crash on Huawei phones)
@@ -340,14 +405,20 @@
  - Fixes some stupid nearclipping issues that are caused by WarDrum's dirty hands
  - Fixes that some data in CollisionData is not being set to zero
  - Fixes a little Rockstar mistake with coronas rendering
+</details>
 
-**Since v1.7.3**
+<details>
+<summary><strong>Since v1.7.3</strong></summary>
+
  - Not only airplanes but also trains and boats have shadows
  - If car is far enough, shadow will be classic (instead of NO SHADOWS)
  - An experimental fix for crazy cruising speed for vehicles
  - Some other issues are fixed now... duh
+</details>
 
-**Since v1.7.2**
+<details>
+<summary><strong>Since v1.7.2</strong></summary>
+
  - Another crash fix... I hate myself... *facepalm*
  - A count of max loading screens can be changed now (default is 7)
  - Probably fixed walking AND aiming on high FPS
@@ -362,14 +433,20 @@
  - MTA: Disable GTA vehicle detachment at rotation
  - Now all airplanes have shadows
  - **Cars (only cars because of a limit)** now have a bigger shadow draw distance
+</details>
 
-**Since v1.7.1**
+<details>
+<summary><strong>Since v1.7.1</strong></summary>
+
  - Goddamn static light shadows from PC!
  - Bumped a limit of static shadows!
  - Static light shadows (from traffic lights, poles and more) draw distance is 3 times bigger
  - Fix accidentally broken "Colorpicker widget". I am sorry.
+</details>
 
-**Since v1.7**
+<details>
+<summary><strong>Since v1.7</strong></summary>
+
  - **Fix broken Swimming Speed Fix** (bruh)
  - CJ is now able to exit vehicle without closing the door (https://github.com/AndroidModLoader/JPatch/issues/28)
  - Removed "Please rate the game" message
@@ -426,8 +503,11 @@
  - Reflections are now centered on a camera instead of *player's neck*
  - Reflections are now bigger in quality (1024x1024 instead of default 512x512 at **max quality**)
  - Fixed a small FX system leakage when using custom effects mod
+</details>
 
-**Since v1.6.1**
+<details>
+<summary><strong>Since v1.6.1</strong></summary>
+
  - A fix for vehicle's entering task (thanks AliAssassiN!)
  - **Wrong vehicle parts colors (thanks B1ack_&_Wh1te and AliAssassiN!)**
  - Planes now have a toggleable smoke/dust (thanks BengbuGuards!)
@@ -437,8 +517,11 @@
  - Automatical streaming memory buff if not enough for the game
  - Fix planes generation coordinates (will partially fix planes that are crashing in front of a player)
  - Fix JPatch crash after CJ dies :(
+</details>
 
-**Since v1.6**
+<details>
+<summary><strong>Since v1.6</strong></summary>
+
  - Colored zone names are back
  - Sand/Dust particles from bullets are limited because they are creating a lot of lag
  - CJ magnetting to stealable objects only when very close
@@ -452,25 +535,35 @@
  - A fix for vehicle's entering task (thanks AliAssassiN!)
  - Fixed wall behind the fog (only for default shaders!)
  - Remove stupid specular from peds
+</details>
 
-**Since v1.5.1**
+<details>
+<summary><strong>Since v1.5.1</strong></summary>
+
  - **Crosshair should be placed at the correct place**
  - Aiming with Country Rifle is now in 3rd person
+</details>
 
-**Since v1.5**
+<details>
+<summary><strong>Since v1.5</strong></summary>
+
  - Animated textures (UVAnim)
  - Vertex Weights
  - Swimming speed
  - Fixed sky multitude (a glitch on high speeds)
  - Fix rear lamps using the wrong damage state, including vehicles with a single tail light, `FixCarsBacklightLightState`
+</details>
  
 ### ***GTA:SA v2.00***
 **Planned/TODO (not ready or broken now)**
  - FoodEatingFix by JuniorDjjr
  - Doubled the directional light sources on models (to match the PC version) <- Shaders thingo :(
  - Bring back normal BMX controls
+</details>
 
-**Since v1.11.0**
+<details>
+<summary><strong>Since v1.11.0</strong></summary>
+
  - rx: Rhino now has fully functional lights
  - SilentPatch: two-players mode fixes
  - SilentPatch: restore weather ped replies
@@ -524,8 +617,11 @@
  - Shadow does not disappear when entering a vehicle
  - Fixed a silence after new track starts, endless silence when no next track was queued
  - Texture caches and IMG archives have true 4 GB support, `Fix4GFiles`
+</details>
 
-**Since v1.10.1**
+<details>
+<summary><strong>Since v1.10.1</strong></summary>
+
  - Since SocialClub was buried, it was also removed from the game
  - PC-like camera that does not move behind you all the time!
  - Fixed an issue where bushes would suddenly switch to dark mode
@@ -535,24 +631,33 @@
  - Improved Inversed Kinematics for character's feet
  - Increased rendering buffer size
  - Entities are now fading out before disappearing like on PC!
+</details>
  
-**Since v1.10.0**
+<details>
+<summary><strong>Since v1.10.0</strong></summary>
+
  - "Select Steering mode" doesnt appear every new game!
  - An ability to use 4 fingers!
  - An ability to aim using gyroscope
  - Some settings now support SAUtils
  - SilentPatch: Revert leftover GTA III code making Securicars very fragile against the player
  - SilentPatch: Drugged up GSF members will now correctly play a dialogue line refusing to join CJ's gang when the player tries to recruit them
+</details>
 
-**Since v1.9.1**
+<details>
+<summary><strong>Since v1.9.1</strong></summary>
+
  - Fixing colored vehicle lights when we have vehiclelights texture in multiple TexDBs
  - Fixes vehicle's turning speed at high FPS
  - Along with ForceDXT, ForceETC and ForcePVR been added
  - mrx.enginner: Fix Xclipse using DXT (without even supporting it)
  - Stop criminals screaming when they run away from cops
  - Fixed broken characters sizes in menu with FPS enabled
+</details>
 
-**Since v1.9**
+<details>
+<summary><strong>Since v1.9</strong></summary>
+
  - A small optimisation for textures loading speed (hashing function)
  - Fixed crazy vehicle shaking (swinging chassis) on high FPS
  - SilentPatch: Fixed an AI issue where enemies became too accurate after the player had been in the car earlier
@@ -574,8 +679,11 @@
  - SilentPatch: Streaming memory bug fix
  - Peds are catching fire when they're in a source
  - Fixed fading in entities at max reflection settings (fixes Rhino wheels and not only)
+</details>
 
-**Since v1.8.1**
+<details>
+<summary><strong>Since v1.8.1</strong></summary>
+
  - SilentPatch: Impound garages
  - SilentPatch: Bigger mirror quality on medium-high settings
  - Fixed a glitch with the timer on high FPS
@@ -587,39 +695,57 @@
  - HUD colors are not brighter anymore
  - Water color fix (from SkyGFX)
  - Enabled CJ's clothes response to the wind in some vehicles
+</details>
 
-**Since v1.8**
+<details>
+<summary><strong>Since v1.8</strong></summary>
+
  - Able to skip "drive" (tripskip)
  - Fixed "collideable" particles such as gunshells (reversed from FxsFuncs)
  - GLAlphaFunc mod is now included (fixing a crash on Huawei phones)
  - Fixes some stupid nearclipping issues that are caused by WarDrum's dirty hands
  - Fixes that some data in CollisionData is not being set to zero
  - Fixes a little Rockstar mistake with coronas rendering
+</details>
 
-**Since v1.7.3**
+<details>
+<summary><strong>Since v1.7.3</strong></summary>
+
  - Not only airplanes but also trains and boats have shadows
+</details>
 
-**Since v1.7.2**
+<details>
+<summary><strong>Since v1.7.2</strong></summary>
+
  - Little fixes for previous JPatch fixes
  - An ability to remove FOV-effect while driving a car (NoVehicleFOVEffect, not applied by default)
  - Now all vehicles have shadows (Trains, some airplanes and etc)
  - **Cars (only cars because of a limit)** now have a bigger shadow draw distance
+</details>
 
-**Since v1.7**
+<details>
+<summary><strong>Since v1.7</strong></summary>
+
  - CJ is now able to exit vehicle without closing the door (https://github.com/AndroidModLoader/JPatch/issues/28)
  - Fix wheels rotation speed on high FPS
  - Reflections are now centered on a camera instead of *player's neck*
  - Reflections are now bigger in quality (1024x1024 instead of default 512x512 at **max quality**)
  - Fixed FX distance multiplier (caused a glitch, reworked)
+</details>
 
-**Since v1.6.1**
+<details>
+<summary><strong>Since v1.6.1</strong></summary>
+
  - Unused detonator animation is working
  - Improved AND fixed Dynamic Streaming Memory
  - Fixed a crash from **"Wrong vehicle parts colors"** fix
  - A fix for vehicle's entering task (thanks AliAssassiN!)
  - Fix planes generation coordinates (will partially fix planes that are crashing in front of a player)
+</details>
 
-**Since v1.6**
+<details>
+<summary><strong>Since v1.6</strong></summary>
+
  - Falling star is now not a black line
  - Jetpack hovering is now "lockable"
  - Planes now have a toggleable smoke/dust (thanks BengbuGuards!)
@@ -627,14 +753,20 @@
  - The camera is not rotating like a crazy when mouse/keyboard is connected (thanks AliAssassiN!)
  - The camera buffer is getting properly cleared. This is fixing "ghosting" underworld (thanks AliAssassiN!)
  - A little mistake by WarDrum related to holding a finger on widgets (thanks AliAssassiN!)
+</details>
 
-**Since v1.5.1**
+<details>
+<summary><strong>Since v1.5.1</strong></summary>
+
  - Fixed a small FX system leakage when using custom effects mod
  - Rewrote cheats hashes, check **GTASA_CHEATS.md** file for more info
  - BengbuGuards: Implement jetpack hover button
  - **AFK/Idle camera!**
+</details>
 
-**Since v1.5**
+<details>
+<summary><strong>Since v1.5</strong></summary>
+
  - BengbuGuards: Second siren is now working
  - BengbuGuards: Player's plane won't disappear after it explodes
  - CJ is no longer breathing with his ass underwater
@@ -649,8 +781,11 @@
  - Michelle dating fix
  - Stealth kill with a knife does NOT require to be crouched anymore (as on PC)
  - RLEDecompress crash is fixed! (allocates more memory)
+</details>
 
-**Since v1.4.3**
+<details>
+<summary><strong>Since v1.4.3</strong></summary>
+
  - Fixed coronas stretching while the weather is foggy
  - SCM fix by JuniorDjrr for "IsPedDead" (broken sometimes?)
  - Fixed water physics (includes swimming speed fix)
@@ -659,16 +794,25 @@
  - FX particles draw distance scaler (default is x2.5)
  - Boat radio antenna animation
  - MixSets: Crouch with any weapons
+</details>
 
-**Since v1.4.2.2**
+<details>
+<summary><strong>Since v1.4.2.2</strong></summary>
+
  - Fixed wall behind the fog (use default shaders!)
+</details>
 
-**Since v1.4.2.1**
+<details>
+<summary><strong>Since v1.4.2.1</strong></summary>
+
  - Fixed broken CrosshairFix after v1.4.2, fix for Country Rifle
  - Changed the values of CrosshairFix so it's more correct
  - Fixed the Country Rifle camera in 3rd person
+</details>
 
-**Since v1.4.2**
+<details>
+<summary><strong>Since v1.4.2</strong></summary>
+
  - Removed "Please rate the game" message
  - Removed IDE flag "ExtraAirResistance"
  - Implement NoRadioCuts
@@ -680,13 +824,19 @@
  - Show muzzle flash for the last bullet
  - Disable a flag to allow shadows to be drawed on all surfaces
  - Weapon spread fix
+</details>
 
-**Since v1.4.1**
+<details>
+<summary><strong>Since v1.4.1</strong></summary>
+
  - Better ForceDXT
  - Vehicle sun glare
  - Wet roads reflections
+</details>
  
-**Since v1.4**
+<details>
+<summary><strong>Since v1.4</strong></summary>
+
  - Finally fixed BuffDistForLightCoronas!
  - Fixed peds are not speaking closer to the game end
  - Always draw wanted stars (disabled by default)
@@ -698,8 +848,11 @@
  - Sprinting on any surface is allowed
  - Camera/Sniper zooming is faster and can be adjusted to be even faster!
  - Minimal FOV for Camera is adjustable (default is 70, set it to 90 or bigger if you need "fish eye" in a camera)
+</details>
 
- **Since v1.3**
+<details>
+ <summary><strong>Since v1.3</strong></summary>
+
  - VitaPort: Fixed cheats hashtable
  - Cheats can now be entered using keyboard
  - Fix save loading crash (may work... no save with that glitch :( )
@@ -713,8 +866,11 @@
  - MixSets: Hostile gangs
  - Adjustable detailed water draw distance (known as water quadrant fix)
  - Peepo: Traffic lights fix
+</details>
  
- **Since v1.2.4**
+<details>
+ <summary><strong>Since v1.2.4</strong></summary>
+
  - Corona sprites draw distance is 3 times bigger
  - Static shadows are moved to the ground a bit
  - **Radar streaming should be fixed**
@@ -723,14 +879,20 @@
  - Re-fixed emergency vehicles disappearing
  - Fixed bikes generator at driving school (for new save file!!!)
  - **Crosshair should be placed at the correct place**
+</details>
  
- **Since v1.2.3**
+<details>
+ <summary><strong>Since v1.2.3</strong></summary>
+
  - Goddamn static light shadows from PC!
  - Bumped a limit of static shadows!
  - Fixed green textures (moved from SkyGFX Mobile)
  - Static light shadows (from traffic lights, poles and more) draw distance is 3 times bigger
+</details>
  
- **Since v1.2.1**
+<details>
+ <summary><strong>Since v1.2.1</strong></summary>
+
  - Remove stupid specular from peds
  - Include objects in checks of FindGroundZ functions (may fix opcode 02CE after using 0107)
  - Automatical streaming memory buff if not enough for the game
@@ -738,8 +900,11 @@
  - ImprovedStreaming: Preload LODs (causes the game to freeze for a few seconds)
  - ImprovedStreaming: Preload animations (disabled by default)
  - ImprovedStreaming: Unloading of unused entities
+</details>
  
- **Since v1.2**
+<details>
+ <summary><strong>Since v1.2</strong></summary>
+
  - Give more space for opcodes 038D+038F
  - Lower threads sleeping timer
  - Dont kill peds when jacking their car, monster!
@@ -753,33 +918,48 @@
  - re3: Multiple instances of semaphore fix (may be not working or useless)
  - re3: Fix a little mistake by R\* in AskForObjectToBeRenderedInGlass
  - re3: Free the space for an object by deleting temporary objects from pool if not enough space
+</details>
  
- **Since v1.1.5**
+<details>
+ <summary><strong>Since v1.1.5</strong></summary>
+
  - Hotfix of experimental fix of 034E opcode
  - Classic CJ's shadow
  - FramerateVigilante: CarSlowDownSpeedFix
  - FramerateVigilante: HeliRotorIncreaseSpeed
+</details>
  
- **Since v1.1.4**
+<details>
+ <summary><strong>Since v1.1.4</strong></summary>
+
  - Hotfix of Skimmer plane
+</details>
  
- **Since v1.1.3**
+<details>
+ <summary><strong>Since v1.1.3</strong></summary>
+
  - Bring back a missing shoot button on S.W.A.T.
  - Fuzzy seek (the game does not load useless data from audio)
  - Fixed water cannons (firetruck/S.W.A.T.) on high FPS
  - An experimental fix of 034E opcode (move object) on high FPS
  - FramerateVigilante: Fixed physical objects push force
  - VitaPort: Fixed Heli/Plane camera
+</details>
  
- **Since v1.1.2**
+<details>
+ <summary><strong>Since v1.1.2</strong></summary>
+
  - Skimmer Plane can be properly get out of water (XMDS)
  - Streaming memory is buffed now
  - Helis/Planes can now fly higher
  - Jetpack can now fly higher
  - 44100Hz audio support without a mod "OpenAL Update"
  - MTA: Disable GTA vehicle detachment at rotation
+</details>
  
- **Since v1.1.1**
+<details>
+ <summary><strong>Since v1.1.1</strong></summary>
+
  - Dont burn player that are driving burning BMX
  - A fix for possible crash from GetCompositeMatrix (might be useless)
  - Cinematic camera when double tapping the camera mode switch button
@@ -787,7 +967,9 @@
  - MTA: Disable setting the occupied's vehicles health to 75.0f when a burning ped enters it
  - MTA: Thrown projectiles throw more accurately
  
- **Since v1.1**
+<details>
+ <summary><strong>Since v1.1</strong></summary>
+
  - Fixed emergency vehicles (FixStreamingDistScale)
  - Moved save pickup in Madd Dogg's Mansion
  - Moved a bribe to the broken bridge from SF building
@@ -797,8 +979,11 @@
  - Fix rear lamps using the wrong damage state, including vehicles with a single tail light, `FixCarsBacklightLightState`
  - Sand/Dust particles from bullets are limited because they are creating a lot of lag
  - Fixed red marker cannot be placed on the right side of the screen
+</details>
  
- **Since v1.0**
+<details>
+ <summary><strong>Since v1.0</strong></summary>
+
  - Animated textures (UVAnim)
  - Vertex Weights
  - Swimming speed
@@ -807,6 +992,7 @@
  - CJ can leave any vehicle at high speeds
  - CJ no more can drop JetPack while he's in air
  - Weapon penalty clean-up when CJ dies
+</details>
 
 ### Optimised CPU math
 
