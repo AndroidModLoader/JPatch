@@ -222,6 +222,14 @@
 
 ### ***GTA:SA v2.10 (64-bit)***
 <details>
+<summary><strong>Since v1.11.1</strong></summary>
+
+ - Fixes for previous JPatch version
+ - Breakable object gibs are not day-lit at night
+ - Fixed pool balls physics
+</details>
+
+<details>
 <summary><strong>Since v1.11.0</strong></summary>
 
  - rx: Rhino now has fully functional lights
@@ -558,6 +566,14 @@
 **Planned/TODO (not ready or broken now)**
  - FoodEatingFix by JuniorDjjr
  - Doubled the directional light sources on models (to match the PC version) <- Shaders thingo :(
+</details>
+
+<details>
+<summary><strong>Since v1.11.1</strong></summary>
+
+ - Fixes for previous JPatch version
+ - Breakable object gibs are not day-lit at night
+ - Fixed pool balls physics
 </details>
 
 <details>
